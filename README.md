@@ -4,13 +4,15 @@
 
 ## 演示视频
 
-**[▶ 观看演示 · 01:21](https://raw.githubusercontent.com/cuic19053-hue/yonglian-park/main/media/demo.mp4)**　五十九分钟能赶回入口吗？
+**[下载有声 MP4 · 01:21](https://raw.githubusercontent.com/cuic19053-hue/yonglian-park/main/media/demo.mp4)**　五十九分钟能赶回入口吗？
 
-[![点击观看 14 永联云游 · 三维导览 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yonglian-park/main/media/demo.mp4)
+下方为全长静音演示，点击画面可下载有声版。
+
+[![全长静音演示 · 14 永联云游 · 三维导览 的演示视频](media/demo.webp)](https://raw.githubusercontent.com/cuic19053-hue/yonglian-park/main/media/demo.mp4)
 
 00:00 规划游线　·　00:26 算上返程　·　00:51 留出余量
 
-1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yonglian-park/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+1080p · 中文合成旁白与字幕 · 合成业务样例　[封面](media/cover.jpg) · [SRT 字幕](media/demo.zh-CN.srt)
 
 ## 动手试算
 
