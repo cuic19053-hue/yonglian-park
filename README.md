@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](现场演示.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:21](https://raw.githubusercontent.com/cuic19053-hue/yonglian-park/main/media/demo.mp4)**　五十九分钟能赶回入口吗？
+
+[![点击观看 14 永联云游 · 三维导览 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yonglian-park/main/media/demo.mp4)
+
+00:00 规划游线　·　00:26 算上返程　·　00:51 留出余量
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yonglian-park/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **14 · 把排队和返程算进路线**　打开项目后按 Alt + T。把预算从 90 改成 105 分钟。也可在游览路线里带入新选的线路。
 
 合成样例核对　示例计入排队与回程共 100 分钟，从超时 10 分钟变为余 5 分钟。试算可导出并在本机复算，不改写业务单据。
